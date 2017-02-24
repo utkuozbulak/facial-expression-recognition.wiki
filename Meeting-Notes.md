@@ -1,4 +1,4 @@
-# Meeting with Gonzales - 23/02/2017
+# Meeting with Enrique - 23/02/2017
 
 best face recognition: Biologojes? Jones? Biolojones? - i dont know how to spell this
 uses ada boost algorithm
